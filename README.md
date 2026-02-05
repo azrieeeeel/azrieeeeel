@@ -1,6 +1,6 @@
 # Hello, I'm Moch. Azril 👋  
 
-Ethical Hacker | Bug Bounty Hunter | Computer Science Teacher | Computer Science Student
+Certified Ethical Hacker | Bug Bounty Hunter | Computer Science | Security Research
 
 - 🥇 BugHunter on HackerOne & BugCrowd
 - 🐞 Reporting bugs to Meta, Mozilla, Microsoft, Apple, Chromium, and others
